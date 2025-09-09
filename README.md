@@ -2,6 +2,4 @@
 A NPC engine that uses AI to create a more dynamic, entertaining, and original approach to the normal scripted AI.
 
 ### Contributers
-Logan Berndt 
-Ruger Berndt
-
+Logan Berndt and Ruger Berndt
